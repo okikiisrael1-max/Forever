@@ -1,0 +1,13 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montez&display=swap');
+
+@import "tailwindcss";
+*{
+    font-family: Jost;
+}
+.link.active{
+    color: tomato;
+}
+.group:hover .options{
+    display: block;
+}
