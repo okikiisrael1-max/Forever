@@ -9,7 +9,7 @@ const Navbar = () => {
   const { cartItems } = useCart();
 
   return (
-    <div className='flex justify-between px-[10%] w-full py-2.5 items-center relative'>
+    <div className='flex justify-between px-[10%] w-full py-2.5 items-center relative z-50 bg-white'>
       <h1 className='flex items-baseline text-2xl text-gray-800 uppercase font-medium'>
         <img className='mx-1.5 w-7' src={logo} alt="logo" />Forever
       </h1>
@@ -52,7 +52,8 @@ const Navbar = () => {
       </div>
 
       {/* Mobile Menu */}
-      <div className={`md:hidden absolute w-full h-full top-0 bg-white right-0 bottom-0 p-5 z-50 ${showMenu ? 'block' : 'hidden'}`}>
+      <div className={`md:hidden absolute w-full h-full top-0 bg-white right-0 bottom-0 p-5 ${showMenu ? 'block' : 'hidden'}`}>
+       <div className={`bg-white`}>
         <span onClick={() => setShowMenu(false)} className='flex ml-auto text-2xs text-gray-500 mb-3.5 cursor-pointer'>
           <i className="bi bi-chevron-left"></i> Back
         </span>
@@ -61,6 +62,8 @@ const Navbar = () => {
         <NavLink onClick={() => setShowMenu(false)} className='flex my-2.5 border-b border-gray-300 link p-2 cursor-pointer text-gray-500 hover:text-gray-800 transition-all' to="/mens">Mens</NavLink>
         <NavLink onClick={() => setShowMenu(false)} className='flex my-2.5 border-b border-gray-300 link p-2 cursor-pointer text-gray-500 hover:text-gray-800 transition-all' to="/women">Women</NavLink>
         <NavLink onClick={() => setShowMenu(false)} className='flex my-2.5 border-b border-gray-300 link p-2 cursor-pointer text-gray-500 hover:text-gray-800 transition-all' to="/contact">Contact</NavLink>
+       </div>
+        
       </div>
     </div>
   )
