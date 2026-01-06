@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { NavLink } from 'react-router-dom'
 import "bootstrap-icons/font/bootstrap-icons.css";
 import logo from '../assets/logo.png'
-import CartButton from './cartButton';
+import CartButton from './cartButton.jsx';
 
 const Navbar = () => {
   const [showMenu, setShowMenu] = useState(false)
